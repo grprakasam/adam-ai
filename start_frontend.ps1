@@ -1,3 +1,3 @@
 ﻿$ErrorActionPreference = 'Continue'
-cd "C:\ADAM_AI\frontend"
+cd "C:\Users\grpra\OneDrive\Desktop\Nov25\ADAM_AI\ADAMAINov25\frontend"
 npm run dev
