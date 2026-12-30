@@ -1,7 +1,8 @@
 # FastAPI and Server
-fastapi==0.104.1
+fastapi==0.136.3
+starlette==1.3.1  # comes with FastAPI, and named here so that it is updated too
 uvicorn[standard]==0.24.0
-python-multipart==0.0.6
+python-multipart==0.0.31
 
 # LLM Providers
 groq>=0.11.0
@@ -18,7 +19,7 @@ sqlalchemy==2.0.36
 asyncpg==0.29.0  # PostgreSQL async driver
 alembic==1.13.0  # Database migrations
 psycopg2-binary==2.9.9  # PostgreSQL adapter (for migrations)
-aiosqlite==0.19.0  # Async SQLite driver for development/tests
+aiosqlite==0.20.0  # Async SQLite driver for development/tests
 
 # File Processing
 python-docx==1.1.0
@@ -37,13 +38,14 @@ numpy>=1.26.0
 # rpy2==3.5.14  # R integration for validation
 
 # CORS and Security
-python-jose[cryptography]==3.3.0
+python-jose[cryptography]==3.5.0
 passlib[bcrypt]==1.7.4
 bcrypt==3.2.2  # Pin to avoid passlib incompatibility with bcrypt>=4
 python-dotenv==1.0.0
 
 # Logging and Monitoring
 loguru==0.7.2
+psutil==7.2.2  # memory and CPU limits (app/middleware/resource_monitor.py)
 
 # Testing
 pytest==7.4.3
@@ -60,7 +62,7 @@ boto3>=1.34         # optional Amazon Bedrock provider (BEDROCK_ENABLED=true)
 # The MCP server has its own environment: pip install -r requirements-mcp.txt
 
 # Code Quality
-black==23.11.0
+black==26.10.1
 flake8==6.1.0
 mypy==1.7.1
 
